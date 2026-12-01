@@ -1,8 +1,8 @@
 {
- "build": 525,
- "version": "1.8.2",
+ "build": 530,
+ "version": "1.8.3",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "19d47465b7fe6541553411037582d3b4a48228adef98c2d1301c091edea44d39",
- "notes": "3D view works without WebGL, plus menus, zoom controls, autosave, rotate/mirror, project summary and more."
+ "sha256": "1f2dfe0c3a51005b3f6390e47cd505230609b5f530f668e035a38bdc1ea128bf",
+ "notes": "Code Check report (stairs, guards, ceilings, toilets, doors, smoke alarms); sample house and Random Build meet new rules"
 }
