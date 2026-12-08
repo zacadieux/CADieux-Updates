@@ -1,8 +1,8 @@
 {
- "build": 530,
- "version": "1.8.3",
+ "build": 531,
+ "version": "1.8.4",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "1f2dfe0c3a51005b3f6390e47cd505230609b5f530f668e035a38bdc1ea128bf",
- "notes": "Code Check report (stairs, guards, ceilings, toilets, doors, smoke alarms); sample house and Random Build meet new rules"
+ "sha256": "f1eb55702549ec2e2e50eced67e5a50ffb9e10e06bd9ea386fe5c194067ef7e6",
+ "notes": "Zoom-to-fit on sample/random build, fit includes decks and stairs, readable room labels"
 }
