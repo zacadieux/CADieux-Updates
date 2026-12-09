@@ -1,8 +1,8 @@
 {
- "build": 543,
- "version": "1.8.5",
+ "build": 544,
+ "version": "1.8.6",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "b176e2ae5d7fdfc8b476d8787ac5135c9fc8379afe33381755675120a695a92b",
- "notes": "Editable roof and dormer framing, aligned 16 in stud layout across parallel walls"
+ "sha256": "7e74105a575b77eb17b3dd323a1f14b53274d5772813559b413953998a22b09f",
+ "notes": "Corner grab handles on selected walls in Corner snap mode"
 }
