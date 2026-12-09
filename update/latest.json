@@ -1,8 +1,8 @@
 {
- "build": 531,
- "version": "1.8.4",
+ "build": 543,
+ "version": "1.8.5",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "f1eb55702549ec2e2e50eced67e5a50ffb9e10e06bd9ea386fe5c194067ef7e6",
- "notes": "Zoom-to-fit on sample/random build, fit includes decks and stairs, readable room labels"
+ "sha256": "b176e2ae5d7fdfc8b476d8787ac5135c9fc8379afe33381755675120a695a92b",
+ "notes": "Editable roof and dormer framing, aligned 16 in stud layout across parallel walls"
 }
