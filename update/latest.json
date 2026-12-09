@@ -1,8 +1,8 @@
 {
- "build": 561,
- "version": "1.9.0",
+ "build": 563,
+ "version": "1.9.1",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "37d14897442d4318410c6f608ed6ec807062a7354aeca000192002aca60a1de2",
- "notes": "Windows avoid staircases, drag objects in 3D, Code Check covers kitchen/bath layout and stair-covered windows"
+ "sha256": "07d1ae05be6318cf78e5e9704cb80ad00fcd1899275d0a92d0fd4205bfde38c8",
+ "notes": "Beams stop at stairwells, Center button for doors, windows, cabinets and furniture"
 }
