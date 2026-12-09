@@ -1,8 +1,8 @@
 {
- "build": 548,
- "version": "1.8.7",
+ "build": 550,
+ "version": "1.8.8",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "ad4575267e5391b46a659e54280619c93f7bb66311f7330972e8ad532c853a2a",
- "notes": "Gable end siding and gap fixes, post/beam wall-style snapping, flush outside-corner walls, Shift moves in 1 inch steps"
+ "sha256": "34628b3583667d852ddcb1c3dcacb52bd71993d7192141219fdb4f3d3be760b6",
+ "notes": "Room tool with interior dimensions, Room dimensions view option"
 }
