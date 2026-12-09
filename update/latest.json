@@ -1,8 +1,8 @@
 {
- "build": 559,
- "version": "1.8.9",
+ "build": 561,
+ "version": "1.9.0",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "a8ef2e23955684cfc90f477cd24d39d1a68b7adbedc5456d966afbc525075799",
- "notes": "Cabinet upgrades (sink base, drawer base, counter materials, island seating), kitchen/bath layout checks (NKBA), room names and Auto-Furnish, updated Sample House"
+ "sha256": "37d14897442d4318410c6f608ed6ec807062a7354aeca000192002aca60a1de2",
+ "notes": "Windows avoid staircases, drag objects in 3D, Code Check covers kitchen/bath layout and stair-covered windows"
 }
