@@ -1,8 +1,8 @@
 {
- "build": 5,
- "version": "1.4",
+ "build": 7,
+ "version": "1.6",
  "apk": "SleepNoise.apk.enc",
  "enc": "aes-256-gcm",
- "sha256": "c8c66e4d1c7e71c93dbd7acd4bdcd0c5e354fcc28605c194cef8b414a373eb97",
- "notes": "New Forest sound with wind, a stream, crickets, spring peepers and distant birds, plus a mix slider for each layer. Stays playing more reliably overnight."
+ "sha256": "544d21684624d96615a2dabdf2b336eb11395c62062dcb84a08aa357daa64160",
+ "notes": "Four new sounds: rain (with puddles, roof and distant thunder), ocean waves, a box fan and a campfire, each with its own mix sliders. Sound is now tuned for your phone speaker or headphones, warmth keeps the volume steady, deeper brown noise, and a 2-hour timer."
 }
