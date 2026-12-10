@@ -1,0 +1,9 @@
+{
+ "build": 8,
+ "version": "1.7",
+ "enc": "aes-256-gcm",
+ "notes": "Built-in updater: Site Time-Lapse now tells you when a new version is out and installs it with one click.",
+ "apk": "lapse.apk.enc",
+ "sha256": "dd0960d634957457f7481b0d4734e2dddb86329fe0ed180adeca804fc16cae87",
+ "size": 115450
+}
