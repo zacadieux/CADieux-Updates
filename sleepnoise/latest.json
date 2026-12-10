@@ -1,0 +1,8 @@
+{
+ "build": 5,
+ "version": "1.4",
+ "apk": "SleepNoise.apk.enc",
+ "enc": "aes-256-gcm",
+ "sha256": "c8c66e4d1c7e71c93dbd7acd4bdcd0c5e354fcc28605c194cef8b414a373eb97",
+ "notes": "New Forest sound with wind, a stream, crickets, spring peepers and distant birds, plus a mix slider for each layer. Stays playing more reliably overnight."
+}
