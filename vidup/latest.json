@@ -1,0 +1,10 @@
+{
+ "build": 30,
+ "version": "2.10.0",
+ "enc": "aes-256-ctr+hmac-sha256",
+ "notes": "Built-in updater: VidUp now tells you when a new version is out and installs it with one click.",
+ "py": "vidup.py.enc",
+ "sha256_py": "67da6fe9dc5d428635c7f14eb25c243527234bc3f8e040ee153a43b7234fb489",
+ "size_py": 391526,
+ "min_build_py": 0
+}
