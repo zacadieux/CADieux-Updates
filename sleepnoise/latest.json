@@ -1,8 +1,8 @@
 {
- "build": 7,
- "version": "1.6",
+ "build": 8,
+ "version": "1.7",
  "apk": "SleepNoise.apk.enc",
  "enc": "aes-256-gcm",
- "sha256": "544d21684624d96615a2dabdf2b336eb11395c62062dcb84a08aa357daa64160",
- "notes": "Four new sounds: rain (with puddles, roof and distant thunder), ocean waves, a box fan and a campfire, each with its own mix sliders. Sound is now tuned for your phone speaker or headphones, warmth keeps the volume steady, deeper brown noise, and a 2-hour timer."
+ "sha256": "874911ff5d4555e05b76ab3ed2ed1759cc68b4fa82b7f5b21d01155943797c2c",
+ "notes": "Fixed thunder, birds and pops coming back after switching sounds late at night. Uses less battery overnight. New home-screen widget for one-tap play and stop, and an optional steady noise layer under the forest, rain, ocean, fan and campfire."
 }
