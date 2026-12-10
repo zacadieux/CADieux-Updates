@@ -1,0 +1,12 @@
+{
+ "build": 22,
+ "version": "1.10.0",
+ "enc": "aes-256-ctr+hmac-sha256",
+ "notes": "Automatic updates: LANShare now tells you when a new version is out and installs it with one click.",
+ "deb": "lanshare.deb.enc",
+ "sha256_deb": "153023fc6906d80d342502130589554f46a56dd5214c36641e7f05c3611fb688",
+ "size_deb": 69372,
+ "py": "lanshare.py.enc",
+ "sha256_py": "515d3816a7b294c4e609a5f1b485b96f6a36f0494dd44740c7148cdb4f0a8e42",
+ "size_py": 255651
+}
