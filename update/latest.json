@@ -1,8 +1,8 @@
 {
- "build": 589,
- "version": "1.9.7",
+ "build": 591,
+ "version": "1.9.8",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "b340c935b2f7699fe973f34fa33d45f6f571d298af894ff420c61a294bb13fe5",
- "notes": "Walk mode with working stairs and wall collision, tabbed Settings, close prompt fix, real version number, appearance polish, Code Check auto-fix"
+ "sha256": "afb18d07f2df209834918c51740f7dfd58db6e99fca8125e102d7021be35e74f",
+ "notes": "BIM: schedules & quantities, clash detection, phases & 4D, review notes, project compare/merge"
 }
