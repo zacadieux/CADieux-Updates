@@ -1,8 +1,8 @@
 {
- "build": 565,
- "version": "1.9.2",
+ "build": 584,
+ "version": "1.9.4",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "d7ba1cd64916cd7f2e9512c7e0c60a1cc9e610d5f4f7e8fb531a4d66ab52b73c",
- "notes": "Faster editing (3D rebuilds batched), driveway and walkway upgrades, cleaner furniture labels, scrolling tool rail"
+ "sha256": "1fc9289428380747f7d9b989469c7004c7fcd40325e8e66338c3866d401ebbb8",
+ "notes": "Appearance polish: cleaner tool rail, grouped properties panel, Code Check auto-fix, smarter kitchen and bedroom layout, IRC span checks"
 }
