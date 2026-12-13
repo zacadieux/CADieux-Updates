@@ -1,8 +1,8 @@
 {
- "build": 584,
- "version": "1.9.4",
+ "build": 589,
+ "version": "1.9.7",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "1fc9289428380747f7d9b989469c7004c7fcd40325e8e66338c3866d401ebbb8",
- "notes": "Appearance polish: cleaner tool rail, grouped properties panel, Code Check auto-fix, smarter kitchen and bedroom layout, IRC span checks"
+ "sha256": "b340c935b2f7699fe973f34fa33d45f6f571d298af894ff420c61a294bb13fe5",
+ "notes": "Walk mode with working stairs and wall collision, tabbed Settings, close prompt fix, real version number, appearance polish, Code Check auto-fix"
 }
