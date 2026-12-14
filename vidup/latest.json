@@ -1,10 +1,10 @@
 {
- "build": 32,
- "version": "2.12.0",
+ "build": 33,
+ "version": "2.12.1",
  "enc": "aes-256-ctr+hmac-sha256",
- "notes": "Download: a Video / Audio only switch - save just the sound as MP3, M4A, Opus, FLAC or WAV, at the bitrate you choose, with cover art. Also faster repeat scans, windows that fit laptop screens and full file names on hover.",
+ "notes": "Download: a red Stop all button, Cancel without selecting, and a right-click menu. Stopped downloads now really stop (force-stopped after 3 seconds) and show as Cancelled instead of Failed.",
  "py": "vidup.py.enc",
- "sha256_py": "867abaa8b189c25f7af30b2770347f4137dacb721ad206284ca27862eb44eb35",
- "size_py": 404168,
+ "sha256_py": "75050021070ce823a3a5d9412a5dd0d2a8fc17b36de212cae0ce9a0f470a78c8",
+ "size_py": 408511,
  "min_build_py": 0
 }
