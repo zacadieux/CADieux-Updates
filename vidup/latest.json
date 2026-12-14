@@ -1,10 +1,10 @@
 {
- "build": 33,
- "version": "2.12.1",
+ "build": 34,
+ "version": "2.13.0",
  "enc": "aes-256-ctr+hmac-sha256",
- "notes": "Download: a red Stop all button, Cancel without selecting, and a right-click menu. Stopped downloads now really stop (force-stopped after 3 seconds) and show as Cancelled instead of Failed.",
+ "notes": "Download: big playlists no longer slow VidUp down (one summary row, a few videos at a time, optional limit), videos you already have are skipped before anything starts, and audio downloads are tagged and filed as Artist/Album/Song for Waveshelf.",
  "py": "vidup.py.enc",
- "sha256_py": "75050021070ce823a3a5d9412a5dd0d2a8fc17b36de212cae0ce9a0f470a78c8",
- "size_py": 408511,
+ "sha256_py": "ace463c7a52a1c13df0ebf5869e1471c74dd20226e22842f567616067c897186",
+ "size_py": 439649,
  "min_build_py": 0
 }
