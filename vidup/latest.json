@@ -1,10 +1,10 @@
 {
- "build": 34,
- "version": "2.13.0",
+ "build": 35,
+ "version": "2.14.0",
  "enc": "aes-256-ctr+hmac-sha256",
- "notes": "Download: big playlists no longer slow VidUp down (one summary row, a few videos at a time, optional limit), videos you already have are skipped before anything starts, and audio downloads are tagged and filed as Artist/Album/Song for Waveshelf.",
+ "notes": "Music: songs are looked up on MusicBrainz and filed as Artist/Album/NN - Title with real album, track and year (and IDs Waveshelf reads). Reversed lyric-channel titles, collaborations and non-songs handled better. New Tools > Fix music names to tidy songs you already have.",
  "py": "vidup.py.enc",
- "sha256_py": "ace463c7a52a1c13df0ebf5869e1471c74dd20226e22842f567616067c897186",
- "size_py": 439649,
+ "sha256_py": "d09f04a12deb2104dbd11d192072673e9c59ae97fba5b66de6432ca41afb6b14",
+ "size_py": 467175,
  "min_build_py": 0
 }
