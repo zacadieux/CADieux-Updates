@@ -1,8 +1,8 @@
 {
- "build": 596,
+ "build": 597,
  "version": "1.9.9",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "c1892f6d7cca6902643cb89916314dd5d58064e4fcb7bf095082939b265da450",
- "notes": "Turret upgrades (new roofs, arched windows, door, stone base), gutters tab with wrap-around mitred corners, dormers flush with exterior walls"
+ "sha256": "92527556df3bdf4ff4a018fd78e08f9c9bf653d9eaf6bbc8636b597e9bd16244",
+ "notes": "Website accounts (email, username and password sign-in); per-account local project storage"
 }
