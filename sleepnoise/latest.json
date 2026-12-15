@@ -1,8 +1,8 @@
 {
- "build": 8,
- "version": "1.7",
+ "build": 11,
+ "version": "2.0",
  "apk": "SleepNoise.apk.enc",
  "enc": "aes-256-gcm",
- "sha256": "874911ff5d4555e05b76ab3ed2ed1759cc68b4fa82b7f5b21d01155943797c2c",
- "notes": "Fixed thunder, birds and pops coming back after switching sounds late at night. Uses less battery overnight. New home-screen widget for one-tap play and stop, and an optional steady noise layer under the forest, rain, ocean, fan and campfire."
+ "sha256": "9df679ef04f34c578855fda60effb22358f4f9d17b00a64bfaad2f7b89ddf95c",
+ "notes": "Real recorded rain that never repeats. A Play button stays on the lock screen after stopping, with clearer battery settings for your phone brand so it keeps playing while locked. Home-screen shortcuts, a +15 min button, favourites, and a tidier, faster screen."
 }
