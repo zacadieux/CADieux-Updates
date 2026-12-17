@@ -1,8 +1,8 @@
 {
- "build": 617,
- "version": "1.9.10",
+ "build": 621,
+ "version": "1.9.11",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "aa5914b75f93bea01e11090b702b392ec7b55ef21d8ec8ea1973da19531aa915",
- "notes": "Deck framing, roof structure, 2D dims and scale bar, camera presets, floor/wall systems, window/door details, typed lengths, terrain grading, foundations, textures, paths, dormer finishes and trim, fascia/rake trim, gable returns, water table"
+ "sha256": "784503228d8259e2555b9594d3c92ea63b5e4d42ee29e67836c0cdcd7f7136d4",
+ "notes": "Experimental 3D Modeler (Options \u2192 3D Modeler): custom furniture and built-ins from real lumber, trim and sheet goods, cut lists, OBJ/STL import and export; gable returns, dormer trim, water table"
 }
