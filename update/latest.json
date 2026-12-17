@@ -1,8 +1,8 @@
 {
- "build": 597,
- "version": "1.9.9",
+ "build": 617,
+ "version": "1.9.10",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "92527556df3bdf4ff4a018fd78e08f9c9bf653d9eaf6bbc8636b597e9bd16244",
- "notes": "Website accounts (email, username and password sign-in); per-account local project storage"
+ "sha256": "aa5914b75f93bea01e11090b702b392ec7b55ef21d8ec8ea1973da19531aa915",
+ "notes": "Deck framing, roof structure, 2D dims and scale bar, camera presets, floor/wall systems, window/door details, typed lengths, terrain grading, foundations, textures, paths, dormer finishes and trim, fascia/rake trim, gable returns, water table"
 }
