@@ -1,8 +1,8 @@
 {
- "build": 643,
+ "build": 644,
  "version": "1.9.13",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "ccb0e1669ce492b3bae906983da161f2b6fd2e5de9bfe9adc425d7a400535856",
- "notes": "Electrical, HVAC and plumbing layouts to the IRC, trade tabs, site features (fences, pools, patios, sheds), real sun for imported addresses, better grass and trees, Modeler pricing and PDF/image export"
+ "sha256": "926ffcf6c8837cdc37226f8368e1068fe18f9dcb1e1f313329a2360a9e73285a",
+ "notes": "Phones and tablets: plan above 3D on upright tablets, more drawing room on phones held sideways, one-row menu bar, bigger touch targets"
 }
