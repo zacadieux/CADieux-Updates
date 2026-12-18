@@ -1,8 +1,8 @@
 {
- "build": 621,
- "version": "1.9.11",
+ "build": 627,
+ "version": "1.9.12",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "784503228d8259e2555b9594d3c92ea63b5e4d42ee29e67836c0cdcd7f7136d4",
- "notes": "Experimental 3D Modeler (Options \u2192 3D Modeler): custom furniture and built-ins from real lumber, trim and sheet goods, cut lists, OBJ/STL import and export; gable returns, dormer trim, water table"
+ "sha256": "973fa7a35dc6c32390f483334c84d881093f316ca758a295bd2c72fb6d969331",
+ "notes": "Job region settings (frost, snow, climate zone), slab frost walls and basement footings in 3D, Modeler: joinery, free rotation, miters, Blender-style tools, hardware catalog, shop drawings and cutting diagrams, explode slider; fix: undo/open kept custom builds and site values"
 }
