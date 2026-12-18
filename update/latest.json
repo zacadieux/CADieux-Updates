@@ -1,8 +1,8 @@
 {
- "build": 627,
- "version": "1.9.12",
+ "build": 643,
+ "version": "1.9.13",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "973fa7a35dc6c32390f483334c84d881093f316ca758a295bd2c72fb6d969331",
- "notes": "Job region settings (frost, snow, climate zone), slab frost walls and basement footings in 3D, Modeler: joinery, free rotation, miters, Blender-style tools, hardware catalog, shop drawings and cutting diagrams, explode slider; fix: undo/open kept custom builds and site values"
+ "sha256": "ccb0e1669ce492b3bae906983da161f2b6fd2e5de9bfe9adc425d7a400535856",
+ "notes": "Electrical, HVAC and plumbing layouts to the IRC, trade tabs, site features (fences, pools, patios, sheds), real sun for imported addresses, better grass and trees, Modeler pricing and PDF/image export"
 }
