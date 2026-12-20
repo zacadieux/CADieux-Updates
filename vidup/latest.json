@@ -1,10 +1,10 @@
 {
- "build": 35,
- "version": "2.14.0",
+ "build": 37,
+ "version": "2.16.0",
  "enc": "aes-256-ctr+hmac-sha256",
- "notes": "Music: songs are looked up on MusicBrainz and filed as Artist/Album/NN - Title with real album, track and year (and IDs Waveshelf reads). Reversed lyric-channel titles, collaborations and non-songs handled better. New Tools > Fix music names to tidy songs you already have.",
+ "notes": "Preview options: length 5-30 s and where it's taken from. Start later at a chosen time. Watch a folder: new videos are upscaled automatically. The queue remembers finished videos between sessions. Also from 2.15: before/after slider with 100 % zoom, live queue (add/reorder/remove mid-batch), right-click menu, totals and disk-space check, your own saved profiles.",
  "py": "vidup.py.enc",
- "sha256_py": "d09f04a12deb2104dbd11d192072673e9c59ae97fba5b66de6432ca41afb6b14",
- "size_py": 467175,
+ "sha256_py": "78e2dbe9c9bf3f88b2644e4f168805d77bb13869fbe0a36cbce4aa7dda72833d",
+ "size_py": 507094,
  "min_build_py": 0
 }
