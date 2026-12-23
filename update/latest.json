@@ -1,8 +1,8 @@
 {
- "build": 644,
+ "build": 657,
  "version": "1.9.13",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "926ffcf6c8837cdc37226f8368e1068fe18f9dcb1e1f313329a2360a9e73285a",
- "notes": "Phones and tablets: plan above 3D on upright tablets, more drawing room on phones held sideways, one-row menu bar, bigger touch targets"
+ "sha256": "4ef13bcbe342e2ec59c176ba22b4bbe3c27fd9917621221cd84ac57dddb75e53",
+ "notes": "Desktop sign-in with paid licence (free: 2 hours/day, weekly check-in); material weights and spans with dead loads in rafter and joist sizing; wall bracing (R602.10); rafter and stringer cut sheets; command search (Ctrl+K); typed rectangle sizes; terrain brush, cut and fill, slope map; circuits and panel directory; plan symbols, legends; chimneys and vents"
 }
