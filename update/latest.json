@@ -1,8 +1,8 @@
 {
- "build": 658,
+ "build": 663,
  "version": "1.9.13",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "04bcae9390bd415d74eca38172af69df04a15429612d22ecd54e3b6323d3f249",
- "notes": "Owner and admin accounts: an Admin section in the Account window to look up accounts and record or remove paid licences; plus everything in build 657"
+ "sha256": "2c6b68a5d7e9161c57f70a81acc7e8a4ececa1165dca8ef80aa2dea74afa903b",
+ "notes": "Trade tools in a left sidebar that sizes to each tab; deck framing to AWC DCA 6 / 2021 IRC R507 (species, posts, decking, cantilevers, hold-downs, knee braces, guards, Deck framing report); edge show/hide tabs fixed"
 }
