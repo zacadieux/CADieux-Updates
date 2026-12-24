@@ -1,11 +1,11 @@
 {
- "build": 40,
- "version": "2.19.0",
+ "build": 41,
+ "version": "2.20.0",
  "enc": "aes-256-ctr+hmac-sha256",
- "notes": "Name your output videos: a File name pattern in the Output tab ({name}, {res}, {fps}, {date}) and Rename output\u2026 for a single video (right-click or F2). Settings tabs now scroll on small screens.",
+ "notes": "Portrait phone videos keep their shape. AI results saved in standard HD colours, and HDR converted properly. GPU encoders found on AMD/Intel cards in PCs with two GPUs. Graphics cards listed by name. Failed videos say why, and there's a log file (Tools).",
  "py": "vidup.py.enc",
- "sha256_py": "10943f43933bfb3e2711554afd54eb3faf1d2a5fe16c8f52e8df374a1c3f3f95",
- "size_py": 541783,
+ "sha256_py": "d36d2861de7c10c348d88d4daed1a0ba4d3c9bac7ffed21ee0a7430b53968d62",
+ "size_py": 552161,
  "min_build_py": 0,
  "min_build_win": 0
 }
