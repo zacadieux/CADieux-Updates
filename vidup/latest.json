@@ -1,11 +1,11 @@
 {
- "build": 39,
- "version": "2.18.0",
+ "build": 40,
+ "version": "2.19.0",
  "enc": "aes-256-ctr+hmac-sha256",
- "notes": "Upscale, then compress: shrink each upscaled video in the same run (Output tab \u2192 Then: Compress the result). Also: VidUp now runs on Windows too (separate installer); Intel/AMD GPU encoders on Windows.",
+ "notes": "Name your output videos: a File name pattern in the Output tab ({name}, {res}, {fps}, {date}) and Rename output\u2026 for a single video (right-click or F2). Settings tabs now scroll on small screens.",
  "py": "vidup.py.enc",
- "sha256_py": "3470b98166d6394de158815132481ea0cd31eb092d147b1456ffb8975fa91a90",
- "size_py": 533123,
+ "sha256_py": "10943f43933bfb3e2711554afd54eb3faf1d2a5fe16c8f52e8df374a1c3f3f95",
+ "size_py": 541783,
  "min_build_py": 0,
  "min_build_win": 0
 }
