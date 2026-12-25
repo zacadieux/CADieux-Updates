@@ -1,12 +1,15 @@
 {
- "build": 22,
- "version": "1.10.0",
+ "build": 27,
+ "version": "1.11.1",
  "enc": "aes-256-ctr+hmac-sha256",
- "notes": "Automatic updates: LANShare now tells you when a new version is out and installs it with one click.",
+ "notes": "Faster with folders of many small files, Activity groups a folder into one entry, tidier settings, clearer messages when a computer refuses a file. Also: LANShare for Windows, duplicate files skipped by default, upload any number of files and folders at once.",
  "deb": "lanshare.deb.enc",
- "sha256_deb": "153023fc6906d80d342502130589554f46a56dd5214c36641e7f05c3611fb688",
- "size_deb": 69372,
+ "sha256_deb": "ccf77e78d35c27e7d0dbb26ffc52eee68f1028efba5d8be65e50eca0f860fa6c",
+ "size_deb": 82020,
  "py": "lanshare.py.enc",
- "sha256_py": "515d3816a7b294c4e609a5f1b485b96f6a36f0494dd44740c7148cdb4f0a8e42",
- "size_py": 255651
+ "sha256_py": "df0591c144de2c2afdb7991a7752148621f78e79e6b0eadc05a7f57cac162720",
+ "size_py": 309706,
+ "win": "lanshare.win.enc",
+ "sha256_win": "8fc6fe5f1be0dd3ba81e95dfa03650fe10be488c8afd1a40f2c361e6c6272934",
+ "size_win": 14330798
 }
