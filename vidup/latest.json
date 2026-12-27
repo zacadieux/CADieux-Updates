@@ -1,11 +1,11 @@
 {
- "build": 41,
- "version": "2.20.0",
+ "build": 43,
+ "version": "2.22.0",
  "enc": "aes-256-ctr+hmac-sha256",
- "notes": "Portrait phone videos keep their shape. AI results saved in standard HD colours, and HDR converted properly. GPU encoders found on AMD/Intel cards in PCs with two GPUs. Graphics cards listed by name. Failed videos say why, and there's a log file (Tools).",
+ "notes": "Fixes: running Compress twice on a folder no longer compresses its own results again; the music fixer works when MusicBrainz can't be reached (and says so); previews no longer leave helper images beside your videos; the 'keep awake' lock can't outlive VidUp. Faster: upscale-then-compress in one pass, colour conversion inside the resize, no false deinterlacing of sharp videos. Lighter on long runs.",
  "py": "vidup.py.enc",
- "sha256_py": "d36d2861de7c10c348d88d4daed1a0ba4d3c9bac7ffed21ee0a7430b53968d62",
- "size_py": 552161,
+ "sha256_py": "e8a4ac51bb8c4d93c5d0e1e24bc214f96c68beab72dd521ec4c57d073e05010b",
+ "size_py": 558010,
  "min_build_py": 0,
  "min_build_win": 0
 }
