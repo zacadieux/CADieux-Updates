@@ -1,8 +1,8 @@
 {
- "build": 663,
+ "build": 677,
  "version": "1.9.13",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "2c6b68a5d7e9161c57f70a81acc7e8a4ececa1165dca8ef80aa2dea74afa903b",
- "notes": "Trade tools in a left sidebar that sizes to each tab; deck framing to AWC DCA 6 / 2021 IRC R507 (species, posts, decking, cantilevers, hold-downs, knee braces, guards, Deck framing report); edge show/hide tabs fixed"
+ "sha256": "39de8262b2d86a0e3ecadb966fa0b47a75591c6dffdfedbfca55c59d2d55a5a0",
+ "notes": "Builds 664-677: accuracy fixes; floor and ceiling joist splits; header tables; fasteners and connectors; rain and drainage simulation; snow and wind stress test with ASCE 7 drifts, uplift and footing bearing; Simulate tab; seven dormer styles with framing; framing review (stud spacing, partition backers, fireblocking, load path, attic access, stair headroom, blocking); commercial IBC 2308 mode; insulation and energy code (UA trade-off); tray and vaulted ceilings with framing"
 }
