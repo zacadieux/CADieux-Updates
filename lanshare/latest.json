@@ -1,15 +1,18 @@
 {
- "build": 27,
- "version": "1.11.1",
+ "build": 29,
+ "version": "1.12.1",
  "enc": "aes-256-ctr+hmac-sha256",
- "notes": "Faster with folders of many small files, Activity groups a folder into one entry, tidier settings, clearer messages when a computer refuses a file. Also: LANShare for Windows, duplicate files skipped by default, upload any number of files and folders at once.",
+ "notes": "Interrupted uploads continue where they stopped. Android: Send with LANShare from any app's Share menu, fixed screen edges and the back gesture on Android 15/16, uses less battery. Also: LANShare for Android, and the Windows connection fix from 1.12.0.",
  "deb": "lanshare.deb.enc",
- "sha256_deb": "ccf77e78d35c27e7d0dbb26ffc52eee68f1028efba5d8be65e50eca0f860fa6c",
- "size_deb": 82020,
+ "sha256_deb": "b0f415db395a54c32f483d253dd67847dc65c94102c30028205c73dccc5dff2a",
+ "size_deb": 88004,
  "py": "lanshare.py.enc",
- "sha256_py": "df0591c144de2c2afdb7991a7752148621f78e79e6b0eadc05a7f57cac162720",
- "size_py": 309706,
+ "sha256_py": "f8957e80540ce00f1511a5b3105bc159f33921e0459bec264fa5d562742b52c2",
+ "size_py": 333082,
  "win": "lanshare.win.enc",
- "sha256_win": "8fc6fe5f1be0dd3ba81e95dfa03650fe10be488c8afd1a40f2c361e6c6272934",
- "size_win": 14330798
+ "sha256_win": "63c629d1294c0441aad1bfed21ad3abaf555e814061c66a827831d03c3428f46",
+ "size_win": 14337604,
+ "apk": "lanshare.apk.enc",
+ "sha256_apk": "06468cf707a6027d70a8439b7896eba2fc5392874c0c1670e0758cbd00cd571c",
+ "size_apk": 20837619
 }
