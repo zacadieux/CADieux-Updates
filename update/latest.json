@@ -1,8 +1,8 @@
 {
- "build": 680,
+ "build": 687,
  "version": "1.9.13",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "eb7377cc6fabc2bdd6bfdd9677c3b022caf4bf6ca9eb000d0f455d9c0e3c815d",
- "notes": "Build 680: Save / Close without saving / Cancel prompt when closing with unsaved work (works on all Linux desktops); cancelling a save no longer marks the project saved; 2D plan view can no longer go blank (wall repair, canvas reset, per-item error guard); floor rim flush with the outside of the wall framing"
+ "sha256": "20dca3beccd4a4a3a7bc8479b67ca3d4a32ed614a4ad43bd639b09efa72825e5",
+ "notes": "Build 687: demo house upstairs hall and enclosed stairwell; new bedroom layout; rain simulation rebuilt (roof slope flow, valleys and dormers, gutters to downspouts with visible streams, overflow, smooth ground flow, ponds), Rain flow lines view, live rain panel; 6in gutter sizing fix; sharper, more realistic textures; 3D view no longer stretches when side panels open or close; close prompt and 2D view fixes"
 }
