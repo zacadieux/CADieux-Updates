@@ -1,8 +1,8 @@
 {
- "build": 677,
+ "build": 680,
  "version": "1.9.13",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "39de8262b2d86a0e3ecadb966fa0b47a75591c6dffdfedbfca55c59d2d55a5a0",
- "notes": "Builds 664-677: accuracy fixes; floor and ceiling joist splits; header tables; fasteners and connectors; rain and drainage simulation; snow and wind stress test with ASCE 7 drifts, uplift and footing bearing; Simulate tab; seven dormer styles with framing; framing review (stud spacing, partition backers, fireblocking, load path, attic access, stair headroom, blocking); commercial IBC 2308 mode; insulation and energy code (UA trade-off); tray and vaulted ceilings with framing"
+ "sha256": "eb7377cc6fabc2bdd6bfdd9677c3b022caf4bf6ca9eb000d0f455d9c0e3c815d",
+ "notes": "Build 680: Save / Close without saving / Cancel prompt when closing with unsaved work (works on all Linux desktops); cancelling a save no longer marks the project saved; 2D plan view can no longer go blank (wall repair, canvas reset, per-item error guard); floor rim flush with the outside of the wall framing"
 }
