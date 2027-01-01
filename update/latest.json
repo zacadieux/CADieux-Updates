@@ -1,8 +1,8 @@
 {
- "build": 687,
+ "build": 691,
  "version": "1.9.13",
  "html": "cadieux.html.enc",
  "enc": "aes-256-gcm",
- "sha256": "20dca3beccd4a4a3a7bc8479b67ca3d4a32ed614a4ad43bd639b09efa72825e5",
- "notes": "Build 687: demo house upstairs hall and enclosed stairwell; new bedroom layout; rain simulation rebuilt (roof slope flow, valleys and dormers, gutters to downspouts with visible streams, overflow, smooth ground flow, ponds), Rain flow lines view, live rain panel; 6in gutter sizing fix; sharper, more realistic textures; 3D view no longer stretches when side panels open or close; close prompt and 2D view fixes"
+ "sha256": "f15fbc3c9fb70fd44386519d497e9f14f9b9e69f7a392e974c462bc5c3413c52",
+ "notes": "Build 691: each wall face finished on its own (colour, texture, baseboard, crown, tile); tile work for floors, showers and tubs, backsplashes and walls with layout, takeoff and code checks; trades review (electrical circuits, AFCI, panel and water heater placement, deck outlets, smoke alarms, HVAC sizing, wet walls, room code minimums); larger sidebar text"
 }
