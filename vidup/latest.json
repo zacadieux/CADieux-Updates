@@ -1,11 +1,11 @@
 {
- "build": 45,
- "version": "2.24.0",
+ "build": 46,
+ "version": "2.24.1",
  "enc": "aes-256-ctr+hmac-sha256",
- "notes": "New: Dub videos (Tools \u2192 Dub videos\u2026). Finds the words in a video and speaks them again with a voice you pick - 100 voices, including English with Arabic, Mandarin, Hindi, Korean, Spanish and Vietnamese accents, Indian, South African, Australian, Canadian, Irish, Scottish and Welsh English, and more languages. Keep the language or translate to English; the original sound is lowered under the new voice. On Ubuntu this needs python3-venv (sudo apt install python3-venv).",
+ "notes": "Fixes dubbing failing with 'open() got an unexpected keyword argument metadata_errors' (a newer audio library changed its options; VidUp now hands Whisper the sound directly).",
  "py": "vidup.py.enc",
- "sha256_py": "9bb3942e0f9b68efd088f3ba77748b0ee63ab147fec957b218da7953a6b15f3b",
- "size_py": 711896,
+ "sha256_py": "31653f9b3e032252e9c9daac5714c654adf384ccc154f8705f3b7176667217ad",
+ "size_py": 712223,
  "min_build_py": 0,
  "min_build_win": 0
 }
