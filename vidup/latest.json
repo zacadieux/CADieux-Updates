@@ -1,11 +1,11 @@
 {
- "build": 46,
- "version": "2.24.1",
+ "build": 47,
+ "version": "2.25.0",
  "enc": "aes-256-ctr+hmac-sha256",
- "notes": "Fixes dubbing failing with 'open() got an unexpected keyword argument metadata_errors' (a newer audio library changed its options; VidUp now hands Whisper the sound directly).",
+ "notes": "Dubbing now takes the old voice out completely and keeps the music and sound effects (new default for 'Original sound'; downloads a 67 MB voice remover the first time). 'Lower it' and 'Replace' are still there.",
  "py": "vidup.py.enc",
- "sha256_py": "31653f9b3e032252e9c9daac5714c654adf384ccc154f8705f3b7176667217ad",
- "size_py": 712223,
+ "sha256_py": "42664e03926956bde09f9691722cf9a1bdf3955e0100eab9b8f838c278353071",
+ "size_py": 718820,
  "min_build_py": 0,
  "min_build_win": 0
 }
