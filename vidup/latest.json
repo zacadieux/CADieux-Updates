@@ -1,11 +1,11 @@
 {
- "build": 44,
- "version": "2.23.0",
+ "build": 45,
+ "version": "2.24.0",
  "enc": "aes-256-ctr+hmac-sha256",
- "notes": "New video editor (Tools \u2192 Edit videos\u2026, Ctrl+E): cut, trim, split, reorder, speed, volume, fades, turn/flip/crop, colour, transitions, titles, music, undo/redo, projects, fast cut, and export straight into the upscale queue. Also 'vidup cut' and 'vidup edit' on the command line.",
+ "notes": "New: Dub videos (Tools \u2192 Dub videos\u2026). Finds the words in a video and speaks them again with a voice you pick - 100 voices, including English with Arabic, Mandarin, Hindi, Korean, Spanish and Vietnamese accents, Indian, South African, Australian, Canadian, Irish, Scottish and Welsh English, and more languages. Keep the language or translate to English; the original sound is lowered under the new voice. On Ubuntu this needs python3-venv (sudo apt install python3-venv).",
  "py": "vidup.py.enc",
- "sha256_py": "d3c57f41f38fd1824d22c07f48cf084590c4053026a2e012643bdb08bab715d3",
- "size_py": 650426,
+ "sha256_py": "9bb3942e0f9b68efd088f3ba77748b0ee63ab147fec957b218da7953a6b15f3b",
+ "size_py": 711896,
  "min_build_py": 0,
  "min_build_win": 0
 }
